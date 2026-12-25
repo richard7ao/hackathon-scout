@@ -16,7 +16,7 @@ Start here:
 
 # About this repository
 
-I'm Richard, a founding engineer in London. I build with a team of AI agents, and the scout is one of them.
+I'm Richard, a software engineer in London. I build with a team of AI agents, and the scout is one of them.
 
 **What it does.** It finds hackathons and open competitions worth entering for one person. It never registers, pays or agrees to terms for me. When I pick one, it hands it to the agent that builds, with the rules, the judging criteria, the sponsor tracks, the required tech and the deadlines.
 
